@@ -6,6 +6,27 @@
   background-size: cover;
 }
 
+@media (max-width: 992) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 772) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 450x;
+  }
+}
+
+@media (max-width: 446) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 250x;
+  }
+}
+
 .container {
   width: 500px;
   height: 100%;
